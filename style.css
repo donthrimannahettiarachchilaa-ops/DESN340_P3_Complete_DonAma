@@ -1,0 +1,2072 @@
+
+/* VIVA CLAYWORKS
+   GLOBAL STYLES */
+
+html {
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    line-height: 150%;
+    color: #5F5B52;
+    background-color: #F7F2EA;
+}
+
+
+/* TYPOGRAPHY */
+
+h1, h2 {
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    color: #302B28;
+}
+
+h1 {
+    font-size: 56px;
+    line-height: 110%;
+    margin: 0 0 16px;
+}
+
+h2 {
+    font-size: 36px;
+    line-height: 120%;
+    margin: 0 0 12px;
+}
+
+h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 130%;
+    color: #302B28;
+    margin: 0 0 8px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 150%;
+    margin: 0 0 16px;
+}
+
+.paragraph-large {
+    font-size: 22px;
+    line-height: 150%;
+}
+
+.small-text {
+    font-size: 16px;
+    line-height: 150%;
+}
+
+
+/* BACKGROUNDS */
+
+.background-light-clay {
+    background-color: #EFE4D8;
+}
+
+.background-ivory {
+    background-color: #F7F2EA;
+}
+
+.background-clay {
+    background-color: #DCC6B0;
+}
+
+.background-white {
+    background-color: #FFFCF8;
+}
+
+
+/* GENERAL */
+
+.section-padding {
+    padding: 72px 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: #824632;
+}
+
+a:hover {
+    color: #302B28;
+}
+
+.text-link {
+    font-weight: 700;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+.site-header {
+    background-color: #FFFCF8;
+    padding: 28px 0;
+    border-bottom: 1px solid #D8C9BA;
+}
+
+.site-logo {
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 120%;
+    color: #64745D;
+    text-decoration: none;
+}
+
+.site-logo:hover {
+    color: #302B28;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px 36px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    display: inline-block;
+    font-size: 17px;
+    font-weight: 400;
+    color: #5F5B52;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    padding: 4px 0;
+}
+
+.nav-link:hover {
+    color: #824632;
+    border-bottom-color: #A65E45;
+}
+
+.nav-link.active {
+    font-weight: 700;
+    color: #302B28;
+    border-bottom-color: #A65E45;
+}
+
+
+
+/* MOBILE HAMBURGER NAVIGATION */
+
+.mobile-menu {
+    display: none;
+    position: relative;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    cursor: pointer;
+    list-style: none;
+}
+
+.hamburger::-webkit-details-marker {
+    display: none;
+}
+
+.hamburger-bar {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: #64745D;
+    border-radius: 2px;
+}
+
+.hamburger:focus-visible {
+    outline: 3px solid #302B28;
+    outline-offset: 4px;
+}
+
+.mobile-nav {
+    position: absolute;
+    top: 54px;
+    right: 0;
+    width: 240px;
+    background-color: #FFFCF8;
+    border: 1px solid #D8C9BA;
+    border-radius: 7px;
+    padding: 16px;
+    z-index: 10;
+}
+
+.mobile-nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.mobile-nav .nav-link {
+    display: block;
+    font-size: 16px;
+    padding: 12px 8px;
+}
+
+.mobile-menu[open] .hamburger-bar:first-child {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.mobile-menu[open] .hamburger-bar:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu[open] .hamburger-bar:last-child {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* BUTTONS AND INTERACTION STATES */
+
+.button,
+.button-secondary {
+    display: inline-block;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 140%;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 36px;
+    border-radius: 7px;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+.button {
+    color: #FFFFFF;
+    background-color: #A65E45;
+    border: 1px solid #A65E45;
+}
+
+.button:hover {
+    color: #FFFFFF;
+    background-color: #824632;
+    border-color: #824632;
+}
+
+.button-secondary {
+    color: #302B28;
+    background-color: #FFFCF8;
+    border: 1px solid #A65E45;
+}
+
+.button-secondary:hover {
+    color: #FFFFFF;
+    background-color: #824632;
+    border-color: #824632;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #302B28;
+    outline-offset: 4px;
+}
+
+button:disabled {
+    background-color: #D8C9BA;
+    color: #5F5B52;
+    border-color: #D8C9BA;
+    cursor: not-allowed;
+}
+
+
+/* HOME PAGE HERO */
+
+.hero-section {
+    padding: 44px 0 64px;
+}
+
+.hero-content {
+    padding-right: 12px;
+}
+
+.hero-content p {
+    margin-bottom: 48px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.hero-img-wrap {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* HOME PAGE EXPERIENCE CARDS */
+
+.experience-section {
+    background-color: #F7F2EA;
+    padding: 72px 0 88px;
+}
+
+.experience-section h2 {
+    margin-bottom: 6px;
+}
+
+.experience-section .row:first-child {
+    margin-bottom: 16px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 16px;
+    background-color: #FFFCF8;
+    border: 1px solid #D8C9BA;
+    border-radius: 9px;
+}
+
+.card-img-wrap {
+    width: 100%;
+    aspect-ratio: 5 / 2;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 14px 4px 4px;
+}
+
+.card-content h3 {
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    font-size: 17px;
+    margin-bottom: 52px;
+}
+
+.card-button {
+    display: block;
+    width: 100%;
+    margin-top: auto;
+    padding: 14px 12px;
+}
+
+
+
+
+/* HOME PAGE ABOUT SECTION */
+
+.about-section {
+    padding: 40px 0;
+}
+
+.about-img-wrap {
+    width: 100%;
+    aspect-ratio: 1.85 / 1;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.about-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-content {
+    padding-left: 20px;
+}
+
+.about-content p {
+    max-width: 480px;
+    margin-bottom: 36px;
+}
+
+
+/* MORE TO DISCOVER */
+
+.discover-section {
+    padding: 64px 0 72px;
+    background-color: #F7F2EA;
+}
+
+.discover-section h2 {
+    margin-bottom: 40px;
+}
+
+.discover-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+}
+
+.discover-img-wrap {
+    width: 100%;
+    aspect-ratio: 2.2 / 1;
+    overflow: hidden;
+    border-radius: 7px;
+    margin-bottom: 16px;
+}
+
+.discover-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.discover-card h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.discover-card p {
+    font-size: 17px;
+    margin-bottom: 24px;
+}
+
+.discover-card .button-secondary {
+    margin-top: auto;
+}
+
+
+/* HOME PAGE VISIT SECTION */
+
+.visit-section {
+    padding: 44px 0 36px;
+}
+
+.visit-section h2 {
+    margin-bottom: 8px;
+}
+
+.visit-section p {
+    margin-bottom: 20px;
+}
+
+
+/* INNER PAGE HERO */
+
+.page-hero {
+    padding: 36px 0 40px;
+}
+
+.page-hero-content {
+    padding-right: 32px;
+}
+
+.page-hero-content p {
+    max-width: 600px;
+    margin-bottom: 0;
+}
+
+.page-hero-img-wrap {
+    width: 100%;
+    aspect-ratio: 5 / 3;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.page-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* SHARED INFORMATION CARDS */
+
+.info-card {
+    height: 100%;
+    padding: 24px;
+    background-color: #FFFCF8;
+    border: 1px solid #D8C9BA;
+    border-radius: 9px;
+}
+
+.info-card h3 {
+    margin-bottom: 16px;
+}
+
+.info-card p:last-child {
+    margin-bottom: 0;
+}
+
+.status-label {
+    display: inline-block;
+    background-color: #EFE4D8;
+    color: #302B28;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 12px;
+    margin-bottom: 16px;
+}
+
+
+/* POTTERY CLASSES PAGE */
+
+.choose-section {
+    background-color: #F7F2EA;
+}
+
+.choose-section .row:first-child,
+.wheel-section .row:first-child,
+.pottery-night-section .row:first-child,
+.before-visit-section .row:first-child {
+    margin-bottom: 16px;
+}
+
+.experience-option {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.experience-option h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.course-price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #302B28;
+    margin-bottom: 8px;
+}
+
+.experience-option .button-secondary {
+    margin-top: auto;
+}
+
+
+/* COURSE COSTS */
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 32px;
+    color: #302B28;
+    font-size: 17px;
+}
+
+.price-table th {
+    text-align: left;
+    font-weight: 400;
+}
+
+.price-table td {
+    text-align: right;
+    font-weight: 700;
+}
+
+.price-table th,
+.price-table td {
+    padding: 12px 0;
+    border-bottom: 1px solid #D8C9BA;
+}
+
+.price-table td {
+    padding-left: 12px;
+}
+
+.price-total {
+    background-color: #EFE4D8;
+}
+
+.price-total th,
+.price-total td {
+    font-weight: 700;
+    padding: 14px 10px;
+}
+
+
+/* WEEKLY SCHEDULE */
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #302B28;
+    font-size: 16px;
+    line-height: 150%;
+}
+
+.schedule-table thead {
+    background-color: #EFE4D8;
+}
+
+.schedule-table thead th {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.schedule-table th {
+    text-align: left;
+}
+
+.schedule-table tbody th {
+    font-weight: 400;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #D8C9BA;
+    vertical-align: top;
+}
+
+
+/* CLASS UPDATES */
+
+.class-update {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    background-color: #DCC6B0;
+    padding: 24px;
+    border-radius: 7px;
+    margin-top: 28px;
+}
+
+.class-update h3 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.class-update p {
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+
+/* POTTERY NIGHT */
+
+.pottery-night-section {
+    background-color: #F7F2EA;
+}
+
+.night-img-wrap {
+    width: 100%;
+    aspect-ratio: 8 / 5;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.night-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.night-content {
+    padding-left: 12px;
+}
+
+.night-content h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.experience-list {
+    padding-left: 20px;
+    margin: 20px 0 36px;
+}
+
+.experience-list li {
+    font-size: 17px;
+    line-height: 150%;
+    margin-bottom: 12px;
+}
+
+
+/* BEFORE YOUR VISIT */
+
+.visitor-cards {
+    row-gap: 24px;
+}
+
+.visitor-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.visitor-card p,
+.visitor-card a {
+    font-size: 17px;
+}
+
+.visitor-card a {
+    font-weight: 700;
+}
+
+
+/* WORKSHOPS AND FIRING PAGE */
+
+.workshops-section {
+    background-color: #F7F2EA;
+}
+
+.workshops-section .row:first-child {
+    margin-bottom: 16px;
+}
+
+.workshop-cards {
+    row-gap: 24px;
+}
+
+.workshop-img-wrap {
+    width: 100%;
+    aspect-ratio: 3.5 / 1;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.workshop-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.workshop-card-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: flex-start;
+    padding: 16px 4px 4px;
+}
+
+.workshop-card-content h3 {
+    margin-bottom: 12px;
+}
+
+.workshop-card-content p {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.workshop-card-content .status-label {
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.workshop-card-content .button-secondary {
+    margin-top: auto;
+}
+
+
+/* WORKSHOP UPDATES */
+
+.workshop-updates {
+    padding: 44px 0;
+}
+
+.workshop-updates p {
+    max-width: 620px;
+    margin-bottom: 24px;
+}
+
+
+/* CUSTOM FIRING */
+
+.custom-firing-section {
+    background-color: #F7F2EA;
+    padding: 56px 0;
+}
+
+.service-notice {
+    background-color: #DCC6B0;
+    padding: 28px;
+    border-radius: 7px;
+    margin-top: 16px;
+}
+
+.service-notice h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service-notice p {
+    margin-bottom: 12px;
+}
+
+.service-notice a {
+    color: #302B28;
+    font-weight: 700;
+}
+
+
+/* FIRING REQUIREMENTS */
+
+.firing-section .row:first-child {
+    margin-bottom: 16px;
+}
+
+.firing-cards {
+    row-gap: 24px;
+}
+
+.firing-card {
+    padding: 28px;
+}
+
+.firing-card h3 {
+    margin-bottom: 24px;
+}
+
+.firing-list {
+    padding-left: 24px;
+    margin: 0;
+}
+
+.firing-list li {
+    font-size: 17px;
+    line-height: 150%;
+    margin-bottom: 24px;
+}
+
+.firing-list li:last-child {
+    margin-bottom: 0;
+}
+
+.firing-note {
+    margin-top: 36px;
+    margin-bottom: 0;
+}
+
+
+/* FIRING ESTIMATE */
+
+.estimate-section {
+    background-color: #F7F2EA;
+    padding: 64px 0 88px;
+}
+
+.estimate-section p {
+    max-width: 680px;
+    margin-bottom: 12px;
+}
+
+.estimate-section .button {
+    margin-top: 24px;
+}
+
+
+/* CONTACT PAGE */
+
+.contact-details-section {
+    background-color: #F7F2EA;
+    padding: 64px 0 84px;
+}
+
+.contact-details-section h2 {
+    margin-bottom: 40px;
+}
+
+.contact-cards {
+    row-gap: 24px;
+}
+
+.contact-card p {
+    font-size: 17px;
+    line-height: 150%;
+}
+
+.contact-card a {
+    overflow-wrap: anywhere;
+}
+
+.contact-card .text-link {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+
+/* OPENING HOURS */
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    line-height: 150%;
+}
+
+.hours-table th {
+    text-align: left;
+    font-weight: 400;
+    padding-right: 12px;
+    vertical-align: top;
+}
+
+.hours-table td {
+    vertical-align: top;
+}
+
+.hours-table th,
+.hours-table td {
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.hours-note {
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+
+/* MAP SECTION */
+
+.map-section {
+    padding: 56px 0 80px;
+}
+
+.map-section h2 {
+    margin-bottom: 40px;
+}
+
+.map-img-wrap {
+    width: 100%;
+    border: 1px solid #D8C9BA;
+    border-radius: 7px;
+}
+
+.map-img {
+    width: 100%;
+    aspect-ratio: 2.3 / 1;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.visit-content {
+    padding-left: 12px;
+}
+
+.visit-content h3 {
+    margin-bottom: 20px;
+}
+
+.visit-content p {
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.visit-content .button-secondary {
+    margin-top: 12px;
+}
+
+
+/* CONTACT FORM */
+
+.message-section {
+    background-color: #F7F2EA;
+    padding: 64px 0;
+}
+
+.message-section h2 {
+    margin-bottom: 8px;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-top: 16px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.form-field label {
+    font-size: 17px;
+    font-weight: 700;
+    color: #302B28;
+    margin-bottom: 10px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    color: #302B28;
+    background-color: #FFFCF8;
+    border: 1px solid #918477;
+    border-radius: 5px;
+    padding: 16px;
+}
+
+.form-field input,
+.form-field select {
+    min-height: 54px;
+}
+
+.form-field textarea {
+    min-height: 200px;
+    resize: vertical;
+}
+
+.form-help {
+    font-size: 14px;
+    line-height: 150%;
+    margin: 8px 0 0;
+}
+
+.form-message {
+    grid-column: span 2;
+}
+
+.form-submit {
+    grid-column: span 2;
+}
+
+.form-submit .button {
+    padding: 14px 48px;
+}
+
+
+/* SHARED FOOTER */
+
+.site-footer {
+    background-color: #DCC6B0;
+    padding: 40px 0 72px;
+}
+
+.site-footer .site-logo {
+    color: #46533F;
+    margin-bottom: 16px;
+}
+
+.footer-info p {
+    font-size: 17px;
+    line-height: 145%;
+    margin-bottom: 6px;
+}
+
+.footer-heading {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 140%;
+    text-transform: uppercase;
+    color: #302B28;
+    margin: 0 0 12px;
+}
+
+.footer-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 6px;
+}
+
+.footer-links a {
+    font-size: 17px;
+    color: #302B28;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #824632;
+    text-decoration: underline;
+}
+
+
+/* TABLET 481px TO 768px */
+
+@media screen and (max-width: 768px)
+and (min-width: 481px) {
+
+    h1 {
+        font-size: 44px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+    .paragraph-large {
+        font-size: 20px;
+    }
+
+    .section-padding {
+        padding: 56px 0;
+    }
+
+   
+    /* HEADER */
+
+    .site-header {
+        padding: 24px 0;
+    }
+
+    .site-header .site-logo {
+        margin-bottom: 0;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .mobile-nav .nav-link {
+        font-size: 16px;
+    }
+
+
+    /* HERO */
+
+    .hero-content,
+    .page-hero-content {
+        padding-right: 0;
+    }
+
+    .hero-content p {
+        margin-bottom: 28px;
+    }
+
+    .hero-img-wrap {
+        margin-top: 32px;
+    }
+
+    .page-hero-content {
+        margin-bottom: 28px;
+    }
+
+    /* HOME PAGE */
+
+    .experience-section .row:last-child,
+    .choose-section .row:last-child {
+        row-gap: 24px;
+    }
+
+    .card-content h3 {
+        font-size: 21px;
+    }
+
+    .card-content p {
+        font-size: 16px;
+        margin-bottom: 32px;
+    }
+
+    .card-button {
+        font-size: 16px;
+    }
+
+    .about-content {
+        padding-left: 0;
+        margin-top: 32px;
+    }
+
+    .about-content p {
+        margin-bottom: 24px;
+    }
+
+    .discover-section h2 {
+        margin-bottom: 28px;
+    }
+
+    .discover-card h3 {
+        font-size: 24px;
+    }
+
+    .discover-card .button-secondary {
+        padding: 12px 18px;
+        font-size: 16px;
+    }
+
+    /* INFORMATION CARDS */
+
+    .info-card {
+        padding: 20px;
+    }
+
+    /* POTTERY CLASSES */
+
+    .experience-option h3 {
+        font-size: 24px;
+    }
+
+    .course-price {
+        font-size: 22px;
+    }
+
+    .wheel-section .row {
+        row-gap: 24px;
+    }
+
+    .class-update {
+        margin-top: 24px;
+        padding: 20px;
+    }
+
+    .night-content {
+        padding-left: 0;
+        margin-top: 28px;
+    }
+
+    .night-content h3 {
+        font-size: 24px;
+    }
+
+    .visitor-card h3 {
+        font-size: 20px;
+    }
+
+    /* WORKSHOPS */
+
+    .workshop-card-content h3 {
+        font-size: 22px;
+    }
+
+    .workshop-card-content .button-secondary {
+        padding: 12px 18px;
+        font-size: 16px;
+    }
+
+    .service-notice {
+        padding: 24px;
+    }
+
+    .firing-card {
+        padding: 24px;
+    }
+
+    .firing-note {
+        margin-top: 24px;
+    }
+
+    /* CONTACT PAGE */
+
+    .contact-details-section h2,
+    .map-section h2 {
+        margin-bottom: 28px;
+    }
+
+    .visit-content {
+        padding-left: 0;
+        margin-top: 28px;
+    }
+
+    .contact-form {
+        gap: 24px;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+        padding: 40px 0;
+    }
+
+    .site-footer .row {
+        row-gap: 32px;
+    }
+
+}
+
+
+/* SMARTPHONE
+   480px AND BELOW */
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .paragraph-large {
+        font-size: 18px;
+    }
+
+    .small-text {
+        font-size: 14px;
+    }
+
+    .section-padding {
+        padding: 40px 0;
+    }
+
+  
+    /* HEADER */
+
+    .site-header {
+        padding: 16px 0;
+    }
+
+    .site-logo {
+        font-size: 20px;
+    }
+
+    .site-header .site-logo {
+        margin-bottom: 0;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .mobile-nav {
+        width: 240px;
+    }
+
+    .mobile-nav .nav-link {
+        font-size: 16px;
+    }
+
+    /* BUTTONS */
+
+    .button,
+    .button-secondary {
+        font-size: 16px;
+        padding: 14px 24px;
+    }
+
+    /* HERO */
+
+    .hero-content,
+    .page-hero-content {
+        padding-right: 0;
+    }
+
+    .hero-content p {
+        margin-bottom: 24px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .hero-img-wrap {
+        margin-top: 24px;
+    }
+
+    .page-hero-content {
+        margin-bottom: 24px;
+    }
+
+    /* HOME PAGE */
+
+    .experience-section .row:last-child,
+    .choose-section .row:last-child {
+        row-gap: 20px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card-content {
+        padding: 12px 2px 2px;
+    }
+
+    .card-content p {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .card-button {
+        width: 100%;
+    }
+
+    .about-content {
+        padding-left: 0;
+        margin-top: 24px;
+    }
+
+    .about-content p {
+        margin-bottom: 24px;
+    }
+
+    .discover-section h2 {
+        margin-bottom: 24px;
+    }
+
+    .discover-section .row:last-child {
+        row-gap: 32px;
+    }
+
+    .discover-card h3 {
+        font-size: 24px;
+    }
+
+    .discover-card p {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .discover-card .button-secondary {
+        width: 100%;
+    }
+
+    /* INFORMATION CARDS */
+
+    .info-card {
+        padding: 16px;
+    }
+
+    /* POTTERY CLASSES */
+
+    .experience-option h3 {
+        font-size: 24px;
+    }
+
+    .course-price {
+        font-size: 20px;
+    }
+
+    .experience-option .button-secondary {
+        width: 100%;
+    }
+
+    .wheel-section .row {
+        row-gap: 20px;
+    }
+
+    .price-table {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .price-table th,
+    .price-table td {
+        padding: 10px 6px;
+    }
+
+    .schedule-table {
+        font-size: 14px;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 8px 6px;
+    }
+
+    .schedule-table thead th {
+        font-size: 12px;
+    }
+
+    .class-update {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+        margin-top: 20px;
+        gap: 16px;
+    }
+
+    .class-update h3 {
+        font-size: 20px;
+    }
+
+    .class-update p {
+        font-size: 16px;
+    }
+
+    .night-content {
+        padding-left: 0;
+        margin-top: 24px;
+    }
+
+    .night-content h3 {
+        font-size: 24px;
+    }
+
+    .experience-list {
+        margin-bottom: 24px;
+    }
+
+    .experience-list li {
+        font-size: 16px;
+    }
+
+    .night-content .button {
+        width: 100%;
+    }
+
+    .visitor-cards {
+        row-gap: 20px;
+    }
+
+    .visitor-card h3 {
+        font-size: 20px;
+    }
+
+    .visitor-card p,
+    .visitor-card a {
+        font-size: 16px;
+    }
+
+    /* WORKSHOPS */
+
+    .workshop-cards,
+    .firing-cards {
+        row-gap: 20px;
+    }
+
+    .workshop-img-wrap {
+        aspect-ratio: 2.5 / 1;
+    }
+
+    .workshop-card-content {
+        padding: 12px 2px 2px;
+    }
+
+    .workshop-card-content p {
+        font-size: 16px;
+    }
+
+    .workshop-card-content .button-secondary {
+        width: 100%;
+    }
+
+    .service-notice {
+        padding: 20px;
+    }
+
+    .service-notice h3 {
+        font-size: 20px;
+    }
+
+    .firing-card {
+        padding: 20px;
+    }
+
+    .firing-list li {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .firing-note {
+        margin-top: 24px;
+    }
+
+    .estimate-section .button {
+        width: 100%;
+    }
+
+    /* CONTACT PAGE */
+
+    .contact-details-section h2,
+    .map-section h2 {
+        margin-bottom: 24px;
+    }
+
+    .contact-cards {
+        row-gap: 20px;
+    }
+
+    .contact-card p {
+        font-size: 16px;
+    }
+
+    .hours-table {
+        font-size: 15px;
+    }
+
+    .map-img {
+        aspect-ratio: 3 / 2;
+    }
+
+    .visit-content {
+        padding-left: 0;
+        margin-top: 24px;
+    }
+
+    .visit-content p {
+        font-size: 16px;
+    }
+
+    .visit-content .button-secondary {
+        width: 100%;
+    }
+
+    /* CONTACT FORM */
+
+    .contact-form {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .form-field label {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .form-field textarea {
+        min-height: 160px;
+    }
+
+    .form-message,
+    .form-submit {
+        grid-column: span 1;
+    }
+
+    .form-submit .button {
+        width: 100%;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+        padding: 32px 0;
+    }
+
+    .site-footer .row {
+        row-gap: 28px;
+    }
+
+    .footer-info p,
+    .footer-links a {
+        font-size: 16px;
+    }
+
+    .footer-heading {
+        margin-bottom: 10px;
+    }
+
+
+
+}
+
+
+
+/* TABLET AND MOBILE HOMEPAGE SPACING */
+
+@media screen and (max-width: 768px) {
+
+    /* POTTERY EXPERIENCE CARDS */
+
+    .experience-section .row:last-child {
+        row-gap: 24px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .card-content {
+        padding: 16px 4px 4px;
+    }
+
+    .card-content h3 {
+        margin-bottom: 8px;
+    }
+
+    .card-content p {
+        margin-bottom: 24px;
+    }
+
+    .card-button {
+        width: 100%;
+    }
+
+
+    /* MORE TO DISCOVER */
+
+    .discover-section .row:last-child {
+        row-gap: 32px;
+    }
+
+    .discover-card {
+        width: 100%;
+    }
+
+    .discover-img-wrap {
+        margin-bottom: 16px;
+    }
+
+    .discover-card h3 {
+        margin-bottom: 8px;
+    }
+
+    .discover-card p {
+        margin-bottom: 20px;
+    }
+
+    .discover-card .button-secondary {
+        width: 100%;
+    }
+
+
+    /* FOOTER SPACING */
+
+    .site-footer .row {
+        row-gap: 32px;
+    }
+
+}
+
+
+/* POTTERY CLASSES - TABLET AND MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    /* CHOOSE YOUR EXPERIENCE */
+
+    .choose-section .row:last-child {
+        row-gap: 24px;
+    }
+
+    .experience-option {
+        padding: 24px;
+    }
+
+    .experience-option h3 {
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+
+    .experience-option .button-secondary {
+        width: 100%;
+    }
+
+    /* COURSE COSTS AND WEEKLY SCHEDULE */
+
+    .wheel-section .row {
+        row-gap: 24px;
+    }
+
+    /* BEFORE YOUR VISIT */
+
+    .visitor-cards {
+        row-gap: 24px;
+    }
+
+    .visitor-card {
+        padding: 24px;
+    }
+
+    .visitor-card h3 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .visitor-card p {
+        font-size: 16px;
+        line-height: 150%;
+    }
+
+    /* FOOTER */
+
+    .site-footer .row {
+        row-gap: 32px;
+    }
+
+}
+
+
+/* WORKSHOPS - TABLET AND MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    /* WORKSHOP CARDS */
+
+    .workshop-cards {
+        row-gap: 24px;
+    }
+
+    .workshop-card {
+        padding: 16px;
+    }
+
+    .workshop-img-wrap {
+        aspect-ratio: 2.5 / 1;
+    }
+
+    .workshop-card-content {
+        padding: 16px 4px 4px;
+    }
+
+    .workshop-card-content h3 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .workshop-card-content p {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .workshop-card-content .status-label {
+        font-size: 13px;
+        margin-top: 8px;
+        margin-bottom: 20px;
+    }
+
+    .workshop-card-content .button-secondary {
+        width: 100%;
+    }
+
+
+    /* FIRING REQUIREMENTS */
+
+    .firing-cards {
+        row-gap: 24px;
+    }
+
+    .firing-card {
+        padding: 24px;
+    }
+
+    .firing-card h3 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .firing-list li {
+        font-size: 16px;
+        line-height: 150%;
+        margin-bottom: 16px;
+    }
+
+    .firing-list li:last-child {
+        margin-bottom: 0;
+    }
+
+    .firing-note {
+        margin-top: 24px;
+    }
+
+
+    /* SERVICE NOTICE */
+
+    .service-notice {
+        padding: 24px;
+    }
+
+    .service-notice h3 {
+        font-size: 22px;
+    }
+
+
+    /* BUTTONS */
+
+    .workshop-updates .button,
+    .estimate-section .button {
+        width: 100%;
+    }
+
+}
+
+
+/* CONTACT PAGE - TABLET AND MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    /* CONTACT INFORMATION CARDS */
+
+    .contact-cards {
+        row-gap: 24px;
+    }
+
+    .contact-card {
+        padding: 24px;
+    }
+
+    .contact-card h3 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
+    .contact-card p {
+        font-size: 16px;
+        line-height: 150%;
+    }
+
+
+    /* OPENING HOURS */
+
+    .hours-table {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .hours-table th,
+    .hours-table td {
+        padding-top: 6px;
+        padding-bottom: 6px;
+    }
+
+    .hours-table td {
+        text-align: right;
+    }
+
+    .hours-note {
+        margin-top: 20px;
+    }
+
+
+    /* MAP AND VISITOR INFORMATION */
+
+    .map-img {
+        aspect-ratio: 2.3 / 1;
+    }
+
+    .visit-content {
+        padding-left: 0;
+        margin-top: 24px;
+    }
+
+    .visit-content h3 {
+        margin-bottom: 12px;
+    }
+
+    .visit-content p {
+        margin-bottom: 16px;
+    }
+
+    .visit-content .button-secondary {
+        width: 100%;
+    }
+
+
+    /* CONTACT FORM */
+
+    .contact-form {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .form-field {
+        width: 100%;
+    }
+
+    .form-field label {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .form-field textarea {
+        min-height: 180px;
+    }
+
+    .form-help {
+        font-size: 14px;
+        line-height: 150%;
+        margin-top: 8px;
+    }
+
+    .form-message,
+    .form-submit {
+        grid-column: span 1;
+    }
+
+    .form-submit .button {
+        width: 100%;
+    }
+
+}
+
+
+
+
